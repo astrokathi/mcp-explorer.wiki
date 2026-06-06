@@ -45,13 +45,3 @@ The workflow follows a standard ReAct loop:
              ▼
      [Stream to UI]
 ```
-
----
-
-## 📂 Next Steps
-Navigate through the tabs above or click the links below to continue learning:
-*   [Getting Started](setup.md) — Learn how to set up the environment and run the code.
-*   [Configuration Guide](configuration.md) — Understand every env variable and JSON parameter.
-*   [Technical Architecture](architecture.md) — Dive deep into agent loops and MCP protocol.
-*   [Component Breakdown](components.md) — Technical details of the Python codebase.
-*   [Testing & Verification](testing.md) — Learn to execute automated and manual browser tests.
